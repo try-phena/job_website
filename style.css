@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 :root {
-  --primary-color: #6a38c2;
+  --primary-color: #6a38ca;
   --primary-color-dark: #6132b4;
   --text-dark: black;
   --text-light: #737373;
@@ -88,7 +88,7 @@ a {
   transition: 0.3s;
 
 }
-
+F
 ul {
   list-style: none;
 
@@ -119,6 +119,7 @@ nav {
   display: flex;
   justify-content: space-between;
   background-color: var(--extra-light);
+  
 
 }
 
@@ -217,7 +218,8 @@ nav {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 2rem;
+  gap: 1rem;
+ 
 }
 
 .header_btns a {
@@ -226,7 +228,7 @@ nav {
   gap: 10px;
   font-size: 1rem;
   font-weight: 500;
-  color: var(--primary-color-dark);
+  color: #6132b4;
 }
 
 .header_btns a span {
@@ -384,5 +386,11 @@ nav {
     justify-content: flex-end;
     background-color: transparent;
     transform: none;
+  }
+}
+
+@media (width > 1024px){
+  .steps_card{
+    padding: 1.5rem;
   }
 }

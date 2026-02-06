@@ -22,19 +22,24 @@ const scrollRevealOption = {
 
 ScrollReveal().reveal(".header_container h2", {
   ...scrollRevealOption,
-})
+});
 
 ScrollReveal().reveal(".header_container h1", {
   ...scrollRevealOption,
   delay: 600,
-})
+});
 
 ScrollReveal().reveal(".header_container h1", {
   ...scrollRevealOption,
   delay: 1000,
-})
+});
 
 ScrollReveal().reveal(".header_btns", {
   ...scrollRevealOption,
   delay: 1500,
-})
+});
+
+ScrollReveal().reveal(".steps_card", {
+  ...scrollRevealOption,
+  interval: 500,
+});
